@@ -1,0 +1,75 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Andriy",
+            "sirname": "Moskalenko",
+            "photo_url": "https://raw.githubusercontent.com/RobocodeSchool/marketplace/main/img/photo.png",
+            "balance": 1500
+        },
+        {
+            "id": 2,
+            "name": "Yuriy",
+            "sirname": "Berezovchuk",
+            "photo_url": "https://raw.githubusercontent.com/RobocodeSchool/marketplace/main/img/cat1.png",
+            "balance": 5790
+        },
+        {
+            "id": 3,
+            "name": "Cat",
+            "sirname": "Egyptian",
+            "photo_url": "https://raw.githubusercontent.com/RobocodeSchool/marketplace/main/img/cat2.jpg",
+            "balance": 0
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Налобний ліхтар Cree XML-T6",
+            "description": "Потужний вологозахищений ліхтар для темних колекторів. Живлення від 18650.",
+            "price": 450,
+            "author_id": 1,
+            "photo_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/img/headlamp.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Газоаналізатор 4-в-1",
+            "description": "Контроль метану, кисню, чадного газу та сірководню під землею.",
+            "price": 2400,
+            "author_id": 3,
+            "photo_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/img/gas-detector.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Чоботи-заброди ОЗК",
+            "description": "Високі гумові заброди для проходження підтоплених ділянок і річок у колекторах.",
+            "price": 1250,
+            "author_id": 2,
+            "photo_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/img/waders.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Тригранний ключ люка",
+            "description": "Міцний сталевий ключ для відкривання технічних люків і ревізій.",
+            "price": 190,
+            "author_id": 1,
+            "photo_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/img/manhole-key.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Рукавички нітрилові посилені",
+            "description": "Захист рук від бруду, вологи та дрібних порізів при спуску скобами.",
+            "price": 120,
+            "author_id": 3,
+            "photo_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/img/gloves.jpg"
+        },
+        {
+            "id": 6,
+            "name": "Респіратор FFP3 з клапаном",
+            "description": "Фільтрація пилу, аерозолів і сторонніх запахів у замкнених приміщеннях.",
+            "price": 260,
+            "author_id": 2,
+            "photo_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/img/respirator.jpg"
+        }
+    ]
+}
